@@ -1,4 +1,4 @@
-# 👋 Hi, I'm **Paulene Patrisha Pare 🌸🎀 **
+# Hi, I'm **Paulene Patrisha Pare** 🌸🎀 
 
 🎓 Computer Science Student @ Oregon State University  
 🤖 AI & Machine Learning Fellow @ Cornell Tech (Break Through Tech AI 2025–2026)  

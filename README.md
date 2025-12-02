@@ -64,7 +64,7 @@ AI Studio Challenge — Michael J. Fox Foundation • Break Through Tech AI
 
 ## 📬 **Contact Me**
 
-📧 Email: **parep@oregonstate.edu**  
+📧 Email: **paulenepatrisha.pare2000@gmail.com**  
 🔗 LinkedIn: [linkedin.com/in/paulene-patrisha-pare-b7a26125a](https://linkedin.com/in/paulene-patrisha-pare-b7a26125a)  
 🌐 GitHub: [github.com/PaulenePatrishaPare](https://github.com/PaulenePatrishaPare)
 

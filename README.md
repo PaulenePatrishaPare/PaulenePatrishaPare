@@ -24,7 +24,7 @@ I’m passionate about building technologies that support patient care, improve 
 
 ## 🚀 **Featured Projects**
 
-### ☁️ **Parkinson’s Freezing of Gait Detection (Fall 2024–2025)**  
+### ☁️ **Parkinson’s Freezing of Gait Detection**  
 AI Studio Challenge — Michael J. Fox Foundation • Break Through Tech AI  
 - Built ML models to detect freezing-of-gait episodes using 3-axis accelerometer data  
 - Engineered large time-series datasets using band-pass filters, Fourier transforms, and tsfresh  

@@ -2,7 +2,7 @@
 
 🎓 Computer Science Student @ Oregon State University  
 🤖 AI & Machine Learning Fellow @ Cornell Tech (Break Through Tech AI 2025–2026)  
-💡 Interested in AI for Healthcare, Clinical Technology Systems, Data Science, and Full-Stack Development  
+💡 Interested in AI or IT for Healthcare, Clinical Technology Systems, Data Science, and Full-Stack Development  
 📍 Based in West Covina, California
 
 I’m passionate about building technologies that support patient care, improve healthcare workflows, and make data more actionable. With a foundation in both **clinical operations** and **technical development**, I love solving problems at the intersection of **people, data, and technology**.
@@ -24,7 +24,7 @@ I’m passionate about building technologies that support patient care, improve 
 
 ## 🚀 **Featured Projects**
 
-### 🔹 **Parkinson’s Freezing of Gait Detection (Fall 2024–2025)**  
+### ☁️ **Parkinson’s Freezing of Gait Detection (Fall 2024–2025)**  
 AI Studio Challenge — Michael J. Fox Foundation • Break Through Tech AI  
 - Built ML models to detect freezing-of-gait episodes using 3-axis accelerometer data  
 - Engineered large time-series datasets using band-pass filters, Fourier transforms, and tsfresh  
@@ -32,7 +32,7 @@ AI Studio Challenge — Michael J. Fox Foundation • Break Through Tech AI
 **Tech:** Python, Pandas, SciPy, tsfresh, FFT, ML pipelines  
 ---
 
-### 🔹 **All-In-One Fitness: Scheduling & Registration System**  
+### ☁️ **All-In-One Fitness: Scheduling & Registration System**  
 - Designed a full-stack web platform for class scheduling for 500+ members  
 - Implemented a 7-table SQL database with stored procedures for secure CRUD operations  
 - Developed responsive UI with dynamic dropdowns and streamlined workflows  
@@ -40,7 +40,7 @@ AI Studio Challenge — Michael J. Fox Foundation • Break Through Tech AI
 
 ---
 
-### 🔹 **Exercise Tracker (MERN Stack)**  
+### ☁️ **Exercise Tracker (MERN Stack)**  
 - Built a Single-Page Application for logging workouts  
 - Created REST API endpoints with data validation and schema enforcement  
 - Designed interactive React frontend with hooks and dynamic state  
@@ -54,7 +54,7 @@ AI Studio Challenge — Michael J. Fox Foundation • Break Through Tech AI
 - 🤝 Leadership roles: Pre-Optometry Club VP • Delta Epsilon Mu Secretary
 
 
-## 🌱 **Extracurriculars & Interests**
+## 🧘‍♀️ **Extracurriculars & Interests**
 - Society of Women Engineers (SWE)  
 - Women in Cybersecurity @ OSU  
 - Healthcare technology & patient-centered innovation  
